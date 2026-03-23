@@ -1,9 +1,0 @@
-pyproject.toml
-lerobot_teleoperator_xr/__init__.py
-lerobot_teleoperator_xr/config_xr_teleoperator.py
-lerobot_teleoperator_xr/xr_teleoperator.py
-lerobot_teleoperator_xr.egg-info/PKG-INFO
-lerobot_teleoperator_xr.egg-info/SOURCES.txt
-lerobot_teleoperator_xr.egg-info/dependency_links.txt
-lerobot_teleoperator_xr.egg-info/requires.txt
-lerobot_teleoperator_xr.egg-info/top_level.txt
