@@ -1,0 +1,7 @@
+lerobot
+xarm-python-sdk
+numpy
+scipy
+opencv-python
+televuer
+teleimager
